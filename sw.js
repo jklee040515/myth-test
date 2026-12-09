@@ -1,4 +1,4 @@
-const CACHE = 'grosin-v1';
+const CACHE = 'grosin-v3';
 const FONTS = 'grosin-fonts';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 self.addEventListener('install', e => {
